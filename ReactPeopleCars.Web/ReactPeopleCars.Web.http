@@ -1,0 +1,6 @@
+@ReactPeopleCars.Web_HostAddress = http://localhost:5273
+
+GET {{ReactPeopleCars.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
